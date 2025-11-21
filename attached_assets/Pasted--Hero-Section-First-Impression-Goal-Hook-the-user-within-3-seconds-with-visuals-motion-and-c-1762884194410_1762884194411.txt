@@ -1,0 +1,249 @@
+🧩 Hero Section (First Impression)
+
+Goal: Hook the user within 3 seconds with visuals, motion, and clarity.
+
+💬 Tagline:
+
+“Emotion + Intelligence = Smarter Investments.”
+
+🎨 Visuals:
+
+3D rotating globe or neuron network (representing the “agentic brain”).
+
+Animated stock tickers flowing behind (Sensex, Nifty, Nasdaq).
+
+Soft gradient background:
+
+from-[#0D1117] to-[#1B2735]
+accent: #00F5A0 and #6C63FF
+
+
+Central Glassmorphic Card with glowing text:
+
+[ A.I.R. ]
+Autonomous Investmenting Agent
+
+
+With a subtle neon line animating left-to-right (AI scan effect).
+
+🧠 CTA Buttons:
+
+[Start Exploring] → scrolls to company search.
+
+[Meet Your AI Agent 🤖] → opens chatbot modal.
+
+💡 Animation Ideas:
+
+Use Framer Motion for text fade-ins, card scale effects.
+
+Use Three.js or Lottie animation for 3D neuron or market ticker globe.
+
+🧠 Section 2: Company Emotion Search
+
+Purpose: Show your “wow” moment — AI transforming company data into emotional insight.
+
+🎯 Layout:
+Left	Right
+Search Bar	Graph + Summary Card
+“Search any company (e.g., L&T, TCS, Infosys)”	Company Performance visualization
+🪄 Behavior:
+
+User types → Gemini 2.5 (Flask API) fetches sentiment + short summary.
+
+Result displayed in a glass card:
+
+😄 Emotion: Optimistic
+💹 Growth: +12%
+🧠 Insight: “Driven by strong Q2 results in energy sector.”
+
+
+Below it: a line chart (Recharts) for last 30 days price (mock data).
+
+AI Agent bubble appears at bottom-right:
+
+🤖 "Reliance shows strong momentum, but watch for oil price corrections."
+
+🌈 Style Tips:
+
+Use animated emoji transitions when emotion changes.
+
+Add subtle particle glow behind the company name.
+
+Cards have floating shadows (drop-shadow-xl blur-lg).
+
+💹 Section 3: Market Overview
+
+Purpose: Show market “mood” rather than just numbers.
+
+🖼️ Design:
+
+Full-width section with background color shift: dark navy → violet hue.
+
+Floating “Market Emotion Meter” at center (needle between Fear–Greed).
+
+💡 Data Display:
+
+📈 Index Cards:
+
+Sensex: +0.8% | 😄
+
+Nifty: +0.6% | 🙂
+
+🔥 Top Sectors Grid:
+
+Tech 🟢 +1.2%
+
+Energy 🔴 -0.4%
+
+💬 Agent summary bubble:
+
+“The market is cautiously optimistic. Tech leads while Energy cools down.”
+
+🎨 Visuals:
+
+Use emoji-based gradient gauge (Fear 😨 → Neutral 😐 → Greed 😎)
+
+Cards gently pulse when market data updates.
+
+Animated line graph transitions when switching days.
+
+💼 Section 4: My Portfolio (Interactive AI)
+
+Purpose: Personalized AI investment intelligence.
+
+🧩 Layout:
+Left	Right
+Manual holdings input	Portfolio visualization + agent advice
+🧠 Flow:
+
+User adds:
+
+Reliance – ₹2000  
+TCS – ₹3000  
+HDFC – ₹1500
+
+
+Data sent to /api/portfolio.
+
+Flask (Gemini) analyzes:
+
+"Portfolio Sentiment": "Neutral"
+"Advice": "Reduce tech exposure to 40%, add FMCG for balance."
+"Expected Stability": +12%
+
+
+Frontend shows Pie chart comparison (Current vs AI Suggested).
+
+Agent replies dynamically:
+
+“Your portfolio is stable, but slightly tech-heavy. I’d add HUL or ITC for safety.”
+
+🎨 Design Features:
+
+2 glowing pie charts side-by-side (Recharts).
+
+Animate the sector shift (Framer Motion’s number counter).
+
+Card colors shift based on sentiment (green glow = positive, red = risky).
+
+💰 Section 5: Investment Planner (Chat Mode)
+
+Purpose: Conversational investment planning = your biggest differentiator.
+
+💬 User Flow:
+
+User clicks “Investment Planner” → chat modal opens.
+
+User types:
+
+“I want to invest ₹10,000 for 5 years.”
+
+AI (Gemini via Flask) responds:
+
+"Let's diversify: 40% Equity, 30% Gold, 30% Bonds."
+"Projected Return: ₹18,200 📈"
+"Risk Level: Moderate"
+
+
+Animated bar chart appears:
+
+Equity 🟦 40%
+
+Gold 🟨 30%
+
+Bonds 🟩 30%
+
+💡 Design:
+
+Chat interface looks premium (like Notion AI or ChatGPT):
+
+Left side: user messages (grey bubbles)
+
+Right side: AI agent (glowing blue edge)
+
+Animated typing dots for agent delay.
+
+Use glassy overlay background blur (backdrop-blur-md).
+
+🧭 Section 6: The Agentic Brain (About Section)
+
+Purpose: Show the AI’s intelligence and future vision.
+
+💡 Content:
+
+“A.I.R. isn’t just a dashboard — it’s an autonomous financial brain that learns from emotions, predicts reactions, and suggests actions.”
+
+Show 3 glowing spheres:
+
+Emotion Understanding
+
+Financial Insight
+
+Action Recommendation
+
+Animate lines connecting them (Three.js / Canvas).
+
+✨ CTA:
+
+[Try A.I.R. Now]
+
+[View Demo →]
+
+🌐 Section 7: Footer
+
+Simple and professional:
+
+A.I.R. — Autonomous Investmenting Agent  
+© 2025 A.I.R. Labs | Powered by Gemini 2.5 | Built on Replit Core
+
+
+Include social icons (LinkedIn, GitHub, Email).
+
+🧩 Technical Implementation Plan (Replit-Ready)
+Layer	Tool	Purpose
+Frontend	Next.js + Tailwind + Framer Motion + Recharts	UI + animations + charts
+Backend	Node.js + Express	API routes (/company, /market, /portfolio)
+AI	Python Flask + Gemini 2.5 API	Sentiment & chat responses
+Database	Mock JSON / MongoDB	Temporary data store
+Hosting	Replit Core (Single Workspace)	All modules in one
+⚙️ Bonus Game-Changer Features (for Hackathon Win 🏆)
+Feature	Description	Why It Wins
+🧠 Emotion-Based Company Dashboard	Shows emotion + growth via emojis	Unique, human approach to finance
+💬 Conversational Investment Planner	No forms, just chat	Easy for judges to grasp quickly
+📊 Portfolio Rebalancer	Shows “Before vs After” graph	Visually powerful
+🌈 Market Mood Meter	Real-time emoji trendline	Adds life to boring finance data
+🤖 AI Avatar Bubble	Gemini agent face animating while replying	Humanizes your AI
+🎬 Final Hackathon Demo Flow (3-Minute Pitch)
+
+Landing Page → “Emotion + Intelligence = Smarter Investments”
+(3D motion, hero animation)
+
+Company Search → “Reliance 😄 Optimistic | Growth +12%”
+
+Market Page → “Market Emotion: Cautious Optimism 😐”
+
+Portfolio → “Reduce Tech 20%, Add FMCG.” (Animated chart)
+
+Planner Chat → “Invest ₹10,000 → ₹18,200 projection 💰”
+
+Final Slide → “Meet A.I.R. — the emotion-aware financial agent.”

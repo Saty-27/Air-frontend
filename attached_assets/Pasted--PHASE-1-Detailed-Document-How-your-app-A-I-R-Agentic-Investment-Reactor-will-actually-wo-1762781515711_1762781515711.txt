@@ -1,0 +1,303 @@
+🚀 PHASE 1 — Detailed Document
+
+(How your app “A.I.R. – Autonomous Investmenting Agent” will actually work end-to-end on Replit)
+
+🧠 A.I.R. (Autonomous Investmenting Agent)
+“Emotion + Intelligence = Smarter Investments”
+🌍 Purpose
+
+A.I.R. is a multi-agent financial intelligence platform that helps users make better investment decisions through emotion-driven AI insights.
+Instead of complex financial data, users experience a chat-based, visual dashboard powered by AI that reads market emotions, suggests portfolio changes, and simulates outcomes.
+
+🧩 SYSTEM OVERVIEW
+
+The system has three layers that communicate seamlessly:
+
+Frontend (Next.js)
+   ↓
+Backend (Node.js + Express)
+   ↓
+AI Engine (Flask + Gemini + HuggingFace)
+
+
+Each layer plays a specific role.
+
+🧱 1. FRONTEND — Next.js + Tailwind + Recharts
+
+Goal:
+Provide an intuitive, animated, emoji-driven dashboard for users.
+
+Key Pages:
+
+Page	Description	API Connected
+/ (Landing Page)	Company Emotion Search	/api/company?name=...
+/market	Market Overview	/api/market
+/portfolio	User’s Portfolio + AI Suggestions	/api/portfolio
+/planner	Conversational Investment Planner	/ai/investment_plan
+
+Technologies Used:
+
+Next.js — for routing & rendering
+
+Tailwind CSS — for design
+
+Recharts — for data visualizations
+
+Framer Motion — for UI animations
+
+Axios — to call Node APIs
+
+⚙️ 2. BACKEND — Node.js + Express
+
+Goal:
+Act as the controller layer that connects frontend UI with AI engine (Flask).
+
+Core Responsibilities:
+
+Receive frontend requests (like /api/company?name=Reliance)
+
+Forward them to Flask AI server (/ai/analyze)
+
+Return Flask’s sentiment/emotion analysis to the frontend
+
+Store and manage mock portfolio data using JSON or MongoDB
+
+Endpoints:
+
+Endpoint	Purpose	Method
+/api/company	Get sentiment data of a company	GET
+/api/market	Get market overview + emotion	GET
+/api/portfolio	Store + analyze portfolio data	POST
+🤖 3. AI ENGINE — Flask + Gemini + HuggingFace
+
+Goal:
+Perform AI-driven emotional and financial analysis.
+
+Key Roles:
+
+Company Sentiment Agent: Analyzes market text/news for a company.
+
+Market Emotion Agent: Understands overall market mood.
+
+Portfolio Advisor Agent: Suggests rebalancing logic based on risk/reward.
+
+Investment Planner Agent: Provides conversational financial planning.
+
+Endpoints:
+
+Endpoint	Purpose
+/ai/analyze	Company emotion & sentiment
+/ai/market	Market-wide sentiment
+/ai/portfolio	Portfolio balance advice
+/ai/investment_plan	Chat-based investment suggestions
+
+Uses:
+
+Gemini 2.5 API → For reasoning & natural responses
+
+HuggingFace Model → For sentiment/emotion classification
+
+Mock data first, then later integrated APIs
+
+💡 WORKFLOW EXAMPLE
+Example: User Searches for “Reliance”
+
+User types “Reliance” in search bar on Next.js page.
+
+Frontend → calls /api/company?name=Reliance (Node).
+
+Node.js → forwards request to Flask /ai/analyze.
+
+Flask → uses mock data or AI models to return:
+
+{
+  "sentiment": "positive",
+  "summary": "Reliance shows strong growth in retail & energy.",
+  "emotion_emoji": "😄"
+}
+
+
+Frontend displays:
+
+Emoji: 😄
+
+Summary text
+
+Chart of growth
+
+Latest news mock
+
+💹 Portfolio Example
+
+User adds holdings:
+
+Reliance ₹2000  
+TCS ₹3000  
+HDFC ₹1500
+
+
+Backend sends data → Flask AI → returns:
+
+{
+  "portfolio_sentiment": "neutral",
+  "suggestion": "Reduce tech to 40%, increase FMCG to 25%.",
+  "expected_gain": "12% higher stability"
+}
+
+
+Frontend shows:
+
+Pie charts (current vs suggested)
+
+Emoji sentiment
+
+AI message bubble
+
+💬 Investment Planner Example
+
+User types in AI chat:
+
+“I want to invest ₹10,000 for 5 years.”
+
+Flask AI responds:
+
+{
+  "advice": "Let's diversify: 40% Equity, 30% Gold, 30% Bonds.",
+  "projected_value": "₹18,200",
+  "risk": "Moderate"
+}
+
+
+Frontend animates:
+
+Allocation bar
+
+Projected returns
+
+Conversational reply:
+
+“Smart choice! Balanced plan for steady growth. 📈”
+
+🧠 DATA FLOW SUMMARY
+User → Next.js → Node.js → Flask → Gemini/HuggingFace → Response → Next.js UI
+
+🧰 TECH STACK
+Layer	Tech
+Frontend	Next.js, Tailwind, Recharts, Framer Motion
+Backend	Node.js, Express, MongoDB (Mock)
+AI Engine	Flask, Gemini 2.5 API, HuggingFace Sentiment
+Hosting	Replit (Monorepo setup)
+📅 HACKATHON ROADMAP
+Phase	Dates	Goal
+Phase 1	Nov 10–13	Setup Replit project + mock API flow
+Phase 2	Nov 14–18	Build all 4 pages (UI + mock data)
+Phase 3	Nov 19–23	Integrate Flask AI layer
+Phase 4	Nov 24–26	Portfolio logic + sentiment scoring
+Phase 5	Nov 27–28	Final polish + pitch-ready build
+✅ MVP (Hackathon Demo Focus)
+Feature	Version
+Company Search	Mock data + AI summary
+Market Overview	Static JSON + Emoji Sentiment
+Portfolio	Mock holdings + AI suggestion
+Planner Chat	Conversational mock AI
+Visuals	Charts + Emoji trendline
+🚀 PHASE 2 — Replit Setup Prompt
+
+(What exactly to tell Replit)
+
+🧩 Copy–Paste This Prompt Into Replit
+
+Project Title:
+🧠 A.I.R. — Autonomous Investmenting Agent
+
+Prompt:
+Create a full-stack AI web app with three services working together:
+
+1️⃣ Folder Structure
+/frontend  → Next.js + Tailwind + Recharts + Framer Motion  
+/backend   → Node.js + Express (API gateway)  
+/ai        → Python Flask (AI & sentiment analysis)
+
+2️⃣ Setup Instructions
+
+Frontend (/frontend):
+
+Initialize with Next.js
+
+Add Tailwind CSS
+
+Add pages: /, /market, /portfolio, /planner
+
+Use Axios to call Node.js APIs
+
+Add Recharts for visualizations and Framer Motion for animations
+
+Backend (/backend):
+
+Create Node.js Express server
+
+Routes:
+
+GET /api/company?name=XYZ → forward to Flask /ai/analyze
+
+GET /api/market → forward to Flask /ai/market
+
+POST /api/portfolio → forward to Flask /ai/portfolio
+
+Use Axios to communicate with Flask server
+
+AI Engine (/ai):
+
+Flask server with routes:
+
+/ai/analyze → return mock company sentiment
+
+/ai/market → return mock market data
+
+/ai/portfolio → return mock portfolio suggestions
+
+/ai/investment_plan → return mock investment advice
+
+Include sample JSON data for now.
+
+3️⃣ Data Flow Example
+
+User searches “Reliance” →
+Next.js → Node.js /api/company → Flask /ai/analyze → Response → Frontend displays Emoji Sentiment.
+
+4️⃣ Environment Variables
+GEMINI_API_KEY=<your_key>
+FLASK_URL=http://localhost:5000
+NODE_URL=http://localhost:3001
+
+5️⃣ Run Commands
+
+In /frontend: npm run dev
+
+In /backend: node server.js
+
+In /ai: python app.py
+
+6️⃣ Goal
+
+Build a working mock prototype showing:
+
+Company sentiment analysis
+
+Market emotion dashboard
+
+Portfolio visualization
+
+Chat-based investment planning
+
+(AI integration can be added later via Gemini API)
+
+✅ Deliverables:
+
+3 working servers (Next.js, Node, Flask)
+
+Full communication loop verified
+
+Mock JSON data displayed in UI
+
+Animated, emoji-driven financial dashboards

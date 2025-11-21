@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="min-h-screen bg-gray-900 flex items-center justify-center p-8">
+        <div class="text-center">
+            <h1 class="text-4xl font-bold mb-8 text-white">Video Test Page</h1>
+            <div class="relative w-[800px] h-[500px] rounded-[22px] border border-white/20 bg-[#0B0F19]/80 backdrop-blur-[20px] p-6 overflow-hidden"
+                 style="transform: perspective(1200px) rotateX(5deg) rotateY(8deg); box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6), inset 0 0 20px rgba(108, 99, 255, 0.1);">
+                
+                <!-- Noise texture overlay -->
+                <div class="absolute inset-0 opacity-5 pointer-events-none"
+                     style="background-image: url('data:image/svg+xml,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noiseFilter\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.65\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noiseFilter)\'/%3E%3C/svg%3E');">
+                </div>
+                
+                <!-- Glow effect -->
+                <div class="absolute inset-0 rounded-[22px] shadow-[0_0_30px_rgba(108,99,255,0.3)] pointer-events-none"></div>
+                
+                <!-- Video Container -->
+                <div class="absolute inset-0 w-full h-full rounded-[22px] overflow-hidden">
+                    <div id="video-wrapper" class="w-full h-full relative">
+                        <video id="test-video" 
+                               class="w-full h-full object-cover hidden">
+                            Your browser does not support the video tag.
+                        </video>
+                        
+                        <!-- Loading state -->
+                        <div id="loading-state" class="w-full h-full flex items-center justify-center bg-gradient-to-br from-purple-900/30 to-indigo-900/30">
+                            <div class="text-center text-white">
+                                <div class="text-4xl mb-4">🎬</div>
+                                <h3 class="text-xl font-bold mb-2">Loading Video...</h3>
+                                <p class="text-gray-300">Please wait</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Error state -->
+                        <div id="error-state" class="w-full h-full hidden bg-gradient-to-br from-purple-900/30 to-indigo-900/30">
+                            <div class="w-full h-full flex items-center justify-center">
+                                <div class="text-center text-white">
+                                    <div class="text-4xl mb-4">🎬</div>
+                                    <h3 class="text-xl font-bold mb-2">A.I.R. Video Presentation</h3>
+                                    <p class="text-gray-300 mb-4">Video failed to load</p>
+                                    <button id="retry-button" class="px-4 py-2 bg-indigo-600 rounded-lg hover:bg-indigo-700 transition-colors">
+                                        Retry
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Status information -->
+            <div class="mt-8 text-white">
+                <p id="status-text" class="text-lg">Initializing...</p>
+                <p id="error-text" class="text-red-400 mt-2 hidden"></p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const video = document.getElementById('test-video');
+            const videoWrapper = document.getElementById('video-wrapper');
+            const loadingState = document.getElementById('loading-state');
+            const errorState = document.getElementById('error-state');
+            const retryButton = document.getElementById('retry-button');
+            const statusText = document.getElementById('status-text');
+            const errorText = document.getElementById('error-text');
+            
+            // Use a more reliable video source
+            const videoSource = 'https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4';
+            
+            function loadVideo() {
+                statusText.textContent = 'Loading video...';
+                errorText.classList.add('hidden');
+                loadingState.classList.remove('hidden');
+                errorState.classList.add('hidden');
+                video.classList.add('hidden');
+                
+                // Clear any existing source
+                video.src = '';
+                
+                // Set up event listeners
+                video.addEventListener('loadstart', function() {
+                    statusText.textContent = 'Starting to load video...';
+                });
+                
+                video.addEventListener('canplay', function() {
+                    statusText.textContent = 'Video ready to play';
+                    loadingState.classList.add('hidden');
+                    errorState.classList.add('hidden');
+                    video.classList.remove('hidden');
+                    video.play().catch(e => {
+                        console.error('Autoplay failed:', e);
+                        statusText.textContent = 'Autoplay blocked - click video to play';
+                    });
+                });
+                
+                video.addEventListener('error', function(e) {
+                    console.error('Video error:', e);
+                    statusText.textContent = 'Video failed to load';
+                    errorText.textContent = `Error: ${video.error ? video.error.message : 'Unknown error'}`;
+                    errorText.classList.remove('hidden');
+                    
+                    loadingState.classList.add('hidden');
+                    video.classList.add('hidden');
+                    errorState.classList.remove('hidden');
+                });
+                
+                // Set the source and load
+                video.src = videoSource;
+                video.load();
+            }
+            
+            // Retry button handler
+            retryButton.addEventListener('click', loadVideo);
+            
+            // Initial load
+            loadVideo();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+✅ 1. What You Must Add to the Market Overview Page (India-Focused)
+
+Your Market Overview Page should feel like the homepage of a powerful India-only stock intelligence platform.
+
+Here is everything your page must include:
+
+⭐ (A) India Market Heat Section — TOP LEVEL INDICATORS
+
+Make this the first hero section:
+
+🔥 1. NIFTY 50 Live Status
+
+Current value
+
+% change
+
+Trend line (mini sparkline graph)
+
+Market emotion (bullish/bearish/neutral)
+
+🔥 2. SENSEX Live Status
+
+Current value
+
+% change
+
+Sparkline
+
+Emotion indicator
+
+🔥 3. India VIX (Volatility Index)
+
+This is very important for investors.
+
+Shows fear/greed
+
+Add color-coded meter
+
+Green = low risk
+
+Red = high risk
+
+✨ This will make your platform look PRO like Zerodha + Tickertape + Moneycontrol.
+
+⭐ (B) Real-Time Market Breadth Section
+
+This tells how the whole market is doing.
+
+Add:
+
+🔼 Advancers vs Decliners (bar chart)
+
+🟦 New 52-week highs vs lows
+
+📈 Top gainers / top losers (India)
+
+🔥 Most active stocks by volume
+
+🔥 Most active stocks by value
+
+This gives full “market health” picture.
+
+⭐ (C) Global Influence Section (Mini Cards)
+
+Because India market reacts to world markets.
+
+Add:
+
+Dow Jones (US)
+
+NASDAQ
+
+Nikkei
+
+Hang Seng
+
+Small sparkline + % change.
+
+⭐ (D) Sector-Wise Performance (You already made this, but upgrade it)
+
+Add these improvements:
+
+Add sector heatmap (Tile view)
+
+Add sector volatility
+
+Add sector sentiment emoji (unique part)
+
+Example:
+
+Sector	% Change	Emotion
+IT	+2.40%	😃 Growing
+Energy	−0.80%	😐 Neutral
+Pharma	+1.10%	🙂 Stable
+Auto	−0.50%	😟 Weak
+⭐ (E) Company Carousel (Auto-Slider)
+
+You mentioned:
+
+“First line 3 companies, next line 3 companies, till end from API.”
+
+Yes!
+Make this section:
+
+🔥 Top Indian Companies Live Slider
+
+Fetch from API:
+
+TCS
+
+RELIANCE
+
+HDFC
+
+INFY
+
+ICICI
+
+BHARTIARTL
+
+KOTAK
+
+ADANI
+
+TITAN
+
+LT
+
+Each card shows:
+
+Price
+
+% change
+
+Mini sparkline
+
+Sentiment emoji
+
+Click to open detail page → /company/TCS
+
+⭐ (F) Real-Time Macroeconomics Section
+
+Add:
+
+Interest rate (RBI Repo Rate)
+
+Crude Oil price
+
+Gold price
+
+USD/INR
+
+FII/DII flows (Foreign Institutional Investors / Domestic Institutional Investors)
+
+This will make your dashboard like a real analyst terminal.
+
+⭐ (G) Trending Keywords in India Market (AI Generated)
+
+Show:
+
+“Bullish on Tech”
+
+“PSU stocks hot today”
+
+“Energy weakness”
+
+“Nifty consolidating”
+
+You can generate this from news + sentiment.
+
+✅ 2. Company Detail Page Improvements
+
+Your company detail page already looks premium (TCS screenshots).
+
+Now add:
+
+⭐ (A) Deep Price Graph (You asked for this)
+
+Add:
+
+1 Day
+
+1 Week
+
+1 Month
+
+3 Months
+
+6 Months
+
+1 Year
+
+5 Years
+
+Graph styles:
+
+Candle chart
+
+Line chart
+
+Volume below the graph
+
+⭐ (B) Technicals Section
+
+Add:
+
+RSI
+
+MACD
+
+Moving averages (50DMA, 200DMA)
+
+Support & resistance levels
+
+Buy/Sell pressure indicators
+
+⭐ (C) Company Fundamentals Mini Section
+
+Add:
+
+Market Cap
+
+PE Ratio
+
+Debt/Equity
+
+Book Value
+
+EPS Growth
+
+ROE
+
+⭐ (D) Analyst Ratings
+
+Show:
+
+Buy %
+
+Hold %
+
+Sell %
+
+⭐ (E) Risk Report
+
+AI generates risk signals:
+
+“High volatility”
+
+“Strong financial health”
+
+“Weak short-term demand”
+
+✅ 3. Portfolio Page (Brokerage Login Integration Page)
+⭐ (A) Connect Your Broker Section
+
+Buttons:
+
+Login with Zerodha Kite
+
+Login with Groww
+
+Login with Upstox
+
+Login with Angel One
+
+Login with ICICI Direct
+
+⭐ (B) Full Portfolio View
+
+Show:
+
+All holdings
+
+Buy price
+
+Current price
+
+P&L
+
+Return %
+
+Weightage chart
+
+Diversification score
+
+⭐ (C) Portfolio Intelligence
+
+AI should give:
+
+Overexposed sectors
+
+Underperforming assets
+
+Risk score
+
+Volatility profile
+
+Rebalancing suggestion
+
+Long-term prediction
+
+⭐ (D) Suggestion Page (Your Idea)
+
+This is amazing.
+
+Add:
+
+“Move to safer assets due to market volatility.”
+
+“Shift from IT → FMCG because defensive sectors outperform during uncertainty.”
+
+“Increase gold allocation because inflation rising.”
+
+AI should compare:
+
+Your portfolio
+
+India market condition
+
+Sector strength
+
+Global cues
+
+Sentiment
+
+And give personalized rebalancing.
+
+⭐ (E) Return Projection Simulator
+
+User can try:
+
+“If I invest ₹5000 every month…”
+
+“If I shift 20% from tech to pharma…”
+
+“If market grows at 10% yearly…”
+
+Graph shows projection.
+
+✅ 4. BONUS PAGE (Optional but Killer Feature)
+🔥 Real-Time India Stock Screener
+
+Add filters:
+
+Price
+
+Volume
+
+PE
+
+RSI
+
+52-week breakout
+
+High momentum
+
+Strong fundamentals
+
+This makes your platform look industry-grade like Screener.in + Tickertape + Trendlyne.
+
+✅ Now, Your 1000+ Word Prompt (VERY DETAILED)
+
+Below is the massive, highly detailed, hackathon-level, premium UI prompt you requested:
+
+🚀 THE 1000+ WORD Prompt You Need (Use for Replit / Designers / Team)
+
+🎯 Purpose:
+This prompt explains EXACTLY how the Market Overview Page, Company Detail Page, Portfolio Page, and Suggestion Page should look, behave, and feel.
+
+You can give this to:
+
+Designers
+
+Developers
+
+Hackathon judges
+
+Replit AI agent
+
+UI generators
+
+Backend team

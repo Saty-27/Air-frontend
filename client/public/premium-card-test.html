@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Dashboard Card Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div id="root" class="min-h-screen bg-gray-900 flex items-center justify-center p-8">
+        <div class="text-center">
+            <h1 class="text-4xl font-bold mb-8 text-white">Premium Dashboard Card Test</h1>
+            <div id="card-container"></div>
+        </div>
+    </div>
+
+    <script type="module">
+        // Create the PremiumDashboardCard using vanilla JavaScript
+        function createPremiumDashboardCard() {
+            const card = document.createElement('div');
+            card.className = 'relative w-[800px] h-[500px] rounded-[22px] border border-white/20 bg-[#0B0F19]/80 backdrop-blur-[20px] p-6 overflow-hidden';
+            card.style.transform = 'perspective(1200px) rotateX(5deg) rotateY(8deg)';
+            card.style.boxShadow = '0 25px 50px -12px rgba(0, 0, 0, 0.6), inset 0 0 20px rgba(108, 99, 255, 0.1)';
+            
+            // Noise texture overlay
+            const noiseOverlay = document.createElement('div');
+            noiseOverlay.className = 'absolute inset-0 opacity-5 pointer-events-none';
+            noiseOverlay.style.backgroundImage = 'url("data:image/svg+xml,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noiseFilter\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.65\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noiseFilter)\'/%3E%3C/svg%3E")';
+            card.appendChild(noiseOverlay);
+            
+            // Glow effect
+            const glowEffect = document.createElement('div');
+            glowEffect.className = 'absolute inset-0 rounded-[22px] shadow-[0_0_30px_rgba(108,99,255,0.3)] pointer-events-none';
+            card.appendChild(glowEffect);
+            
+            // Video Container
+            const videoContainer = document.createElement('div');
+            videoContainer.className = 'absolute inset-0 w-full h-full rounded-[22px] overflow-hidden';
+            
+            // Placeholder content
+            const placeholder = document.createElement('div');
+            placeholder.className = 'w-full h-full bg-gradient-to-br from-purple-900/30 to-indigo-900/30 flex items-center justify-center';
+            
+            const content = document.createElement('div');
+            content.className = 'text-center text-white';
+            
+            const icon = document.createElement('div');
+            icon.className = 'text-4xl mb-4';
+            icon.textContent = '🎬';
+            
+            const title = document.createElement('h3');
+            title.className = 'text-xl font-bold mb-2';
+            title.textContent = 'A.I.R. Video Presentation';
+            
+            const subtitle = document.createElement('p');
+            subtitle.className = 'text-gray-300';
+            subtitle.textContent = 'Premium Dashboard Card';
+            
+            content.appendChild(icon);
+            content.appendChild(title);
+            content.appendChild(subtitle);
+            placeholder.appendChild(content);
+            videoContainer.appendChild(placeholder);
+            card.appendChild(videoContainer);
+            
+            return card;
+        }
+
+        // Render the component
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.getElementById('card-container');
+            container.appendChild(createPremiumDashboardCard());
+        });
+    </script>
+</body>
+</html>

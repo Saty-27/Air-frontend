@@ -1,0 +1,45 @@
+When a user opens the page /company/TCS, the experience should feel like entering a complete intelligence room dedicated to that company. The goal of this page is simple: even if a person knows NOTHING about stock markets, after spending 5 minutes reading this dashboard, they should walk away feeling: “I know everything about this company — its history, performance, risk, strength, news, future prediction, technicals, fundamentals, everything.”
+
+The page begins with the hero card you already built — the company name, the emoji for sentiment, and the current trading price. But immediately after that, the entire screen should blossom into a fully comprehensive company intelligence ecosystem.
+
+The first and most important thing is the Deep Historical Performance Graph. The graph you currently have is too basic. Instead, this graph must show data from the FIRST year the company started trading up until the current date. The timeline on the bottom should be scrollable and zoomable. The graph should support switching between candle mode, line mode, and mountain mode. It should allow the user to toggle overlays like 50-day moving average, 200-day moving average, Bollinger Bands, volume bars, RSI panel, and MACD panel. This single graph must feel like a mini-TradingView but inside your UI style. A beginner must be able to compare long-term growth, short-term dips, major collapses, bull runs, and recovery periods. This gives them a sense of historical stability and volatility.
+
+Under this graph, the page transitions into the Company Overview Section, which explains the company in simple language. Not a robotic Wikipedia paragraph, but a clear, AI-generated explanation that says what the company does, what industry it belongs to, who its customers are, where its revenue comes from, and how it makes money. This overview makes even a beginner understand the core business model without searching on Google.
+
+Next, the page introduces a Founders & Leadership Panel. This section shows the founder, current CEO, CFO, board members, and leadership changes over the last few years. Each leader has a small profile photo, name, role, tenure, and AI-generated impact summary. A beginner will instantly understand who drives the company and how credible the leadership is.
+
+Following leadership, the page moves into a Financial Health Dashboard. This is not a single table but a complete set of financial KPIs shown in a visually stunning layout: revenue growth over 10 years, profit margins, debt-to-equity ratio trend, cash flow stability, dividend history, payout ratio, ROE, ROCE, and earnings per share trend. The section should feel alive — bars animating, trends highlighted in green or red. Even a beginner will immediately understand whether the company is financially strong or weak.
+
+Below this section, the page unfolds a Quarterly Results Breakdown. This part is extremely important for Indian investors because results impact stock movements. You will show the last 8–12 quarters of revenue, profit, EBITDA, expenses, EPS, and guidance. But instead of showing boring numbers, convert them into a timeline of insights: “Company’s profit grew despite rising costs,” “Margin pressure detected last two quarters,” and “Strong QoQ recovery expected.” This helps beginners understand short-term performance.
+
+Then comes the Peer Comparison Lab, where the company’s performance is compared with competitors inside the same sector. If the user is seeing TCS, the page compares it with Infosys, Wipro, HCL Tech. If it's Reliance, compare it with ONGC, Adani Enterprises, BPCL. Show side-by-side charts: revenue, PE ratio, volatility, sentiment score, and price performance. A beginner will immediately see whether this company is better or worse than its competitors.
+
+After peer comparison, the page should open into a Shareholding Pattern Analyzer. This shows who owns the company: promoters, FIIs, DIIs, retail investors, mutual funds. Show quarter-by-quarter change, top buying institutions, and whether promoter stake is increasing or decreasing. A beginner learns one simple truth: “If big institutions are buying, the company is strong.”
+
+Next, the page introduces Risk Analysis & Red Flags. This must be AI-generated and brutally honest. You highlight risks in the company: lawsuits, high debt, declining clients, global exposure risk, dependency on one sector, or vulnerability to recession. Each risk card glows red and expands on hover. For a beginner, this makes the company feel transparent.
+
+Under risks, the page transitions into a Innovation & R&D Section. Show what new products, technologies, patents, or business expansions the company is working on. For tech firms like TCS or Infosys, show AI initiatives, cloud migration, digital transformation. For Reliance, show Jio expansions, green energy plans, retail penetration. A beginner now feels excited about the future.
+
+Now the Dividend & Rewards Section appears — showing dividend history, consistency of payouts, ex-dividend dates, bonus shares, splits, and any special dividends over the past decade. A beginner sees the “rewarding nature” of the company.
+
+Following this, the page must show a Major Events Timeline — a horizontal scrollable story from past to present. Events like mergers, acquisitions, partnerships, scandals, leadership changes, major stock crashes and recoveries. Each event appears like a milestone in a journey, making the company’s life story easy to understand.
+
+After events, the page displays a dedicated News Sentiment Heatmap, not just a news list. A heatmap shows how positive, neutral, or negative the news for this company has been over the last 7 days. If 80% news is green, the beginner understands positivity easily.
+
+Then you add a Price Prediction & AI Forecast section. Using historical performance, sector trends, macro-economic indicators, and sentiment, the model generates a short-term and long-term forecast for the stock. Not financial advice — but probability-based trends: “Expected to move sideways,” “Potential breakout zone,” “Strong long-term compounder.” A beginner loves clarity.
+
+Next comes Technical Strength Zone, where all main technical indicators are shown like in a trader’s dashboard: RSI, MACD, momentum score, volatility index, support and resistance levels, pivot points, and trend strength. You don’t simply show charts — you explain each indicator in simple English for beginners.
+
+The page now introduces the Valuation Insight Panel, showing whether the stock is undervalued or overvalued. Show PE against sector PE, PEG ratio, historical valuation band, fair price estimate, and intrinsic value model. A beginner sees whether the stock is expensive or cheap.
+
+Then comes the Opportunity vs Threat Meter — a big glowing gauge that shows whether current market conditions support buying, holding, or waiting. It uses sentiment, fundamentals, technicals, and macro conditions.
+
+Next is the Volatility and Stability Profile, showing how stable the stock is compared to Nifty and its sector. A beginner sees whether the stock is safe or risky.
+
+The second-last section is a Beginner Summary Box, where everything from above is converted into a simple “Beginner-Friendly Explanation.” This is one paragraph that says:
+“What type of company this is, whether it is safe, how stable its growth is, what risks exist, and what long-term investors usually do with this stock.”
+
+Finally, the page ends with the A.I.R. Personalized Recommendation, which uses all factors and generates a fully custom insight:
+“Your portfolio risk level indicates that adding this stock may improve diversification because it belongs to a stable sector with low volatility,”
+or
+“Due to high valuation and weak quarterly earnings, consider observing for a dip before investing.”

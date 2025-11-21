@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="min-h-screen bg-gray-900 flex items-center justify-center p-8">
+        <div class="text-center">
+            <h1 class="text-4xl font-bold mb-8 text-white">Video Test Page</h1>
+            <div class="relative w-[800px] h-[500px] rounded-[22px] border border-white/20 bg-[#0B0F19]/80 backdrop-blur-[20px] p-6 overflow-hidden"
+                 style="transform: perspective(1200px) rotateX(5deg) rotateY(8deg); box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6), inset 0 0 20px rgba(108, 99, 255, 0.1);">
+                
+                <!-- Noise texture overlay -->
+                <div class="absolute inset-0 opacity-5 pointer-events-none"
+                     style="background-image: url('data:image/svg+xml,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noiseFilter\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.65\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noiseFilter)\'/%3E%3C/svg%3E');">
+                </div>
+                
+                <!-- Glow effect -->
+                <div class="absolute inset-0 rounded-[22px] shadow-[0_0_30px_rgba(108,99,255,0.3)] pointer-events-none"></div>
+                
+                <!-- Video Container -->
+                <div class="absolute inset-0 w-full h-full rounded-[22px] overflow-hidden">
+                    <video id="test-video" 
+                           src="https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4" 
+                           autoplay 
+                           loop 
+                           muted 
+                           playsinline
+                           class="w-full h-full object-cover">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const video = document.getElementById('test-video');
+            
+            video.addEventListener('canplay', function() {
+                console.log('Video can play');
+            });
+            
+            video.addEventListener('error', function(e) {
+                console.error('Video error:', e);
+            });
+        });
+    </script>
+</body>
+</html>

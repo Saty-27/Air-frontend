@@ -1,0 +1,425 @@
+Build the UI for A.I.R. — Autonomous Investmenting Agent, an AI-driven investment assistant web app with a futuristic, premium, and fluid interface, inspired by the uploaded reference video (original-50b3b12780545edf5499079baf99bc77.mp4).
+The design should look like a finance AI dashboard — clean glassmorphism surfaces, motion effects, glowing gradients, and interactive elements.
+
+💻 Tech Stack:
+
+Next.js (App Router)
+
+Tailwind CSS (for styling)
+
+Framer Motion (for smooth animations)
+
+Recharts (for graphs)
+
+TypeScript (optional if supported)
+
+🧠 Theme Keywords:
+Agentic Intelligence, AI-powered finance, emotion-driven investment, modern gradients, glassmorphism, premium feel, soft neon glow, clean minimal layout, animated transitions.
+
+🖥️ Layout Requirements (Main Pages)
+
+1️⃣ Landing Page (Home)
+
+Hero section with large heading: “A.I.R. — Your Emotionally Intelligent Investment Agent.”
+
+Subtext: “Analyze emotions, predict markets, and plan your financial future.”
+
+Center search bar: “Search any company (e.g. L&T, Reliance, TCS...)”
+
+Background with gradient particles or slow-moving wave animation (Framer Motion or CSS).
+
+Minimal glowing button: “Explore Market” → navigates to /market
+
+2️⃣ Market Overview Page (/market)
+
+Cards showing NIFTY/SENSEX mock data with emoji sentiment badges 😄 😐 😢
+
+Animated Recharts line graph showing “Market Emotion Over Time.”
+
+Section for “Top Gainers / Losers” with hover animation (scale and glow).
+
+Agent insight card: “The market is showing cautious optimism 📈.”
+
+3️⃣ Company Search Page (/company/[name])
+
+Company info card (name, mock stock price, % change, emoji sentiment).
+
+Graph of company performance using Recharts.
+
+Agent comment bubble: “Reliance sentiment is optimistic this week.”
+
+Floating glowing button: “Add to Portfolio.”
+
+4️⃣ Portfolio Page (/portfolio)
+
+Pie chart of mock portfolio allocations.
+
+Side-by-side “Current vs AI Suggested Portfolio.”
+
+Animated gauge showing portfolio risk level (use emojis for emotion).
+
+Agent advice card: “Reducing tech exposure improves stability by 12%.”
+
+5️⃣ Investment Planner Page (/planner)
+
+Chat-like UI (floating chat window at center bottom).
+
+User types “I want to invest ₹10,000 for 5 years.”
+
+Agent replies dynamically: “Let’s diversify — 40% Equity, 30% Gold, 30% Bonds.”
+
+Display projected graph with growth animation.
+
+Include typing animation and slight agent avatar pulse effect.
+
+🎨 Design & Animation Notes
+
+💫 1. Core Visual Philosophy — "Finance Meets AI Elegance"
+
+Your website’s look should make users feel like they’re talking to an intelligent system, not just viewing charts.
+
+The visual language = calm intelligence + futuristic confidence.
+Every UI element (buttons, cards, typography) should reflect emotional intelligence and precision.
+
+Imagine you’ve opened Apple Finance AI, where data flows like liquid and design feels alive.
+
+Your theme:
+
+“Emotional Intelligence meets Financial Logic.”
+
+🎨 Color Palette (Dark Premium Mode)
+
+The entire experience should feel dark, ambient, and deep, illuminated by soft neon hues that respond to user motion.
+
+Purpose	Color	Effect
+Background Gradient	#0C0E1A → #1B103E → #2E186A	Deep navy to violet gradient with slight grain
+Primary Accent	#6C63FF	Neon violet (agent glow, buttons, highlights)
+Secondary Accent	#00F5A0	Turquoise green accent for data visualization
+Card Surface	rgba(255,255,255,0.05)	Transparent glass with subtle blur
+Text Primary	#EAEAEA	Soft white, not harsh
+Text Muted	#B3B3B3	For sublabels or descriptions
+✨ Glassmorphism Settings
+
+Each card, input, and section should use a glass layer:
+
+background: rgba(255,255,255,0.05);
+backdrop-filter: blur(20px);
+border: 1px solid rgba(255,255,255,0.1);
+box-shadow: 0 0 40px rgba(108,99,255,0.1);
+border-radius: 20px;
+
+
+Add a subtle animated light gradient that moves slowly across the card edges using CSS keyframes:
+
+@keyframes glow-shift {
+  0% { box-shadow: 0 0 30px rgba(108,99,255,0.2); }
+  50% { box-shadow: 0 0 50px rgba(108,99,255,0.4); }
+  100% { box-shadow: 0 0 30px rgba(108,99,255,0.2); }
+}
+
+
+This makes it look “alive.”
+
+🧠 2. Typography & Hierarchy — The “AI Intelligence” Feel
+
+Your typography should whisper sophistication.
+Choose fonts that look like the UI of a quantum dashboard — clean geometry, high legibility, futuristic edge.
+
+Fonts:
+
+Headings: Orbitron (Bold, Tracking-Wider)
+
+Body: Inter or Sora (Light to Regular)
+
+Agent messages: DM Sans or Manrope (for conversational warmth)
+
+Sizes:
+Element	Font Size	Weight
+Hero Title	4.5rem (responsive)	700
+Subtext	1.25rem	400
+Card Title	1.2rem	600
+Card Text	0.95rem	400
+
+Use letter-spacing: 0.05em on all headings to give a sleek, AI-like rhythm.
+
+Text Gradient:
+
+For emphasis on “AI” or “Emotion,” apply a subtle animated gradient:
+
+.bg-clip-text text-transparent bg-gradient-to-r from-[#6C63FF] via-[#00F5A0] to-[#6C63FF]
+
+🧩 3. Layout System — Modular & Cinematic
+
+All sections should use a grid-based layout with ample spacing (Tailwind’s px-12 py-16 as baseline).
+
+Hero Section (Landing Page)
+
+Background: full-screen gradient with soft moving light (Framer Motion opacity waves).
+
+Title: “A.I.R. — Your Emotionally Intelligent Investment Agent.”
+
+Animate in using Framer Motion spring fade-up.
+
+Subtitle: “Analyze emotions. Predict markets. Plan smarter.”
+
+Typing effect or slide-in from right.
+
+Search Bar:
+
+Glass input with placeholder “🔍 Search any company (e.g. L&T, TCS...)”
+
+On focus → soft neon border glow animation.
+
+Button:
+
+Label: “Explore Market”
+
+On hover: gentle scale (1.05), glow intensifies.
+
+Animate using whileHover={{ scale: 1.05, boxShadow: "0 0 20px #6C63FF" }}
+
+Background Animation:
+Use a Framer Motion moving gradient:
+
+<motion.div
+  className="absolute inset-0 bg-gradient-to-br from-[#0C0E1A] via-[#1B103E] to-[#2E186A]"
+  animate={{ backgroundPosition: ["0% 50%", "100% 50%"] }}
+  transition={{ duration: 12, repeat: Infinity, repeatType: "reverse" }}
+/>
+
+📊 4. Market Overview Page — Emotion-Driven Data Visualization
+
+This is where your agentic emotion intelligence comes alive visually.
+
+Layout:
+
+Two sections:
+
+Market Summary (Top Half) — glowing index cards
+
+Trends (Bottom Half) — animated line chart + AI insight bubble
+
+A) Market Summary Cards
+
+Each card represents:
+
+NIFTY 50
+
+SENSEX
+
+Global Index (mock)
+
+Card content:
+
+📈 NIFTY 50 — 22,324 (+0.54%) 😄
+Market Emotion: Optimistic
+
+
+Card Animations:
+
+Hover: glow pulse, scale-up
+
+Entry: fade-up from opacity 0 → 1
+
+Glow color changes based on sentiment (green = positive, gray = neutral, red = negative)
+
+Icons: Use Lucide Icons or Phosphor Icons with gradients.
+E.g. for growth, use:
+
+<TrendingUp className="text-[#00F5A0]" />
+
+B) Emotion Graph (Recharts)
+
+Use Recharts AreaChart with gradient fills.
+
+Gradient color:
+
+Positive: #00F5A0
+
+Neutral: #FFC107
+
+Negative: #FF3D71
+
+Smooth transitions on hover:
+
+<Area type="monotone" dataKey="emotionIndex" stroke="#6C63FF" fillOpacity={0.2} />
+
+C) Agent Insight Box
+
+Positioned bottom-right, floating bubble:
+
+“The market shows cautious optimism. Construction and energy sectors outperform others.”
+
+Animate text entry word-by-word using framer-motion sequence.
+
+🏢 5. Company Page — Emotionally Intelligent Report
+
+When a user searches for a company (mock or real API):
+
+Show:
+
+Company logo
+
+Current price
+
+Daily % change
+
+Sentiment emoji
+
+Mini trend graph
+
+Recent news highlights
+
+Agent comment box
+
+Layout = 3D card floating on blurred glass background.
+
+3D Effect:
+
+Use CSS transform layers:
+
+transform-style: preserve-3d;
+perspective: 1200px;
+
+
+When user hovers → the card tilts slightly toward cursor using Framer Motion useMotionValue() and rotateX/rotateY.
+
+Agent Response Animation:
+
+Display a glowing circle avatar on the left, with typing animation:
+
+💬 “L&T shows strong recovery trends this week. 
+Market sentiment remains optimistic with steady volume growth.”
+
+💼 6. Portfolio Page — Emotion-Based Rebalancing Visualization
+Layout:
+
+Split screen:
+Left → Pie Chart
+Right → AI Suggestion Box + Risk Meter
+
+Pie Chart:
+
+Use Recharts PieChart with animated transition on data update.
+
+Gradient segments (tech = violet, FMCG = green, energy = orange).
+
+On hover, segment glows with outer ring pulse.
+
+Risk Meter:
+
+Circular progress bar or gauge meter showing “Risk Level”:
+😇 Stable → 😐 Moderate → 😈 Risky
+
+Animate needle motion with Framer Motion spring.
+
+Agent Advice Box:
+
+“Your Tech exposure is 62%. Reducing to 40% and adding FMCG may increase stability by 15%.”
+
+Background: gradient border glow.
+
+Appear with slide-in-right motion.
+
+💬 7. Investment Planner Page — Conversational AI Flow
+
+This page is the soul of your app.
+
+Chat Interface:
+
+Floating chat window (bottom-right)
+
+Glassy, curved message bubbles
+
+Agent avatar with pulsing gradient ring
+
+Typing indicator with 3 animated dots (Framer Motion)
+
+Smooth scroll on new message
+
+Agent Message Example:
+
+“For your ₹10,000 5-year plan, I recommend:
+💰 40% Equity
+🪙 30% Gold
+🏦 30% Bonds
+Projected Return: ₹18,200 📈”
+
+Typing Animation Code Example:
+
+<motion.div
+  initial={{ opacity: 0, y: 10 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.4 }}
+>
+  {message}
+</motion.div>
+
+
+3D Depth:
+The background should have slow particle drift or gradient light waves.
+Use framer-motion to animate background scale and opacity as the chat activates.
+
+🎬 8. Navigation & Interactions
+Navbar:
+
+Fixed top, glassmorphic, blurred background.
+
+Left: Logo “A.I.R.” with glowing dot above “I”
+
+Center: Links — Home, Market, Portfolio, Planner
+
+Right: AI status circle glowing softly (green = active, violet = thinking)
+
+Animate the AI indicator with slow pulse:
+
+<motion.div
+  animate={{ scale: [1, 1.1, 1], opacity: [0.8, 1, 0.8] }}
+  transition={{ duration: 2, repeat: Infinity }}
+  className="w-3 h-3 rounded-full bg-[#6C63FF]"
+/>
+
+🌌 9. Background & Motion Effects (Premium Layer)
+Floating Lights:
+
+Use small divs (absolute, rounded-full) that move slowly with Framer Motion random paths:
+
+<motion.div
+  className="absolute w-2 h-2 bg-[#6C63FF]/50 rounded-full blur-sm"
+  animate={{
+    x: [0, 50, -50, 0],
+    y: [0, -30, 30, 0],
+  }}
+  transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+/>
+
+Parallax Depth:
+
+On scroll, background moves slower than foreground cards for subtle 3D feel.
+
+🎯 10. Overall Feel Summary
+
+✅ Every element must feel alive but calm.
+✅ Transitions should be slow, fluid, not jerky (duration: 0.5–1.2s).
+✅ Focus on emotion-driven UI feedback:
+
+When market = fear → cooler tones
+
+When optimism → warm gradient shifts
+✅ The agent’s UI must always feel like it’s “listening” — glowing ring, smooth pulses, hover sounds.🧩 Navigation Bar
+
+Fixed translucent navbar (blurred glassmorphism) with links:
+
+Home | Market | Portfolio | Planner | About
+
+Right side: glowing circle (AI indicator) that pulses gently.
+
+⚡ Bonus Effects (for visual wow)
+
+Floating animated particles or waves in background.
+
+Gradient glow under cards (hover → pulse).
+
+Parallax scroll on landing hero text.
+
+Agent Avatar glowing pulse while typing.

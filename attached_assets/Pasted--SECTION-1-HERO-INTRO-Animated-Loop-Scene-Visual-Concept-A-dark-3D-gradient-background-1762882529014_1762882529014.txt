@@ -1,0 +1,140 @@
+🧩 SECTION 1 — HERO / INTRO (Animated Loop Scene)
+🎥 Visual Concept:
+
+A dark, 3D gradient background (navy → black → violet) with:
+
+Continuous animated GIF / Lottie loop:
+
+Floating 3D stock graphs, glowing particles, and neural waves (like data flowing).
+
+A.I.R. logo in center glowing like a reactor.
+
+Smooth camera motion (GitHub-style hero background movement).
+
+🖋️ Text Overlay:
+A.I.R. — Autonomous Investmenting Agent
+Emotion + Intelligence = Smarter Investments
+
+
+Buttons (Framer Motion hover):
+
+[🚀 Explore AI Agent]
+
+[📊 Analyze Market]
+
+[💼 My Portfolio]
+
+🎨 Design Elements:
+
+Neon green (#00FFAD) & soft purple (#8A2BE2) glows.
+
+Typographic hierarchy:
+
+Title: “Orbitron” font
+
+Subheading: “Sora” or “Inter”
+
+Background GIF: subtle animated world grid / wave pattern (can use Haikei + Lottie loop).
+
+✅ Loop Idea (Replit/GIF Integration):
+
+Use a .mp4 or .webm continuous loop exported from LottieFiles or Spline.
+
+Keep 25–30 FPS, ~5–10s loop.
+
+🧩 SECTION 2 — WHY A.I.R.? (Explain the Problem)
+🧠 Text:
+
+“Markets are driven by emotions.
+Investors panic, overbuy, or freeze.
+A.I.R. understands emotion — and helps you act intelligently.”
+
+🎨 Visual:
+
+3 floating emotion cards:
+
+😨 Fear → “Sell too soon”
+
+😎 Greed → “Buy too much”
+
+😐 Neutral → “Miss the opportunity”
+
+Agent voice bubble:
+
+“I detect emotional imbalance — let’s optimize your next move.”
+
+✨ Hover each emotion → card glows with animated pulse and displays insight.
+
+🧩 SECTION 3 — HOW IT WORKS (3 Steps Animation)
+🎬 Concept:
+
+Animated 3-step scroll using Framer Motion fade-ins:
+
+1️⃣ Detect Emotion → 
+2️⃣ Analyze Market → 
+3️⃣ Optimize Portfolio
+
+
+Each step shows an animation loop:
+
+Detect Emotion — waveform scanner animation.
+
+Analyze Market — rotating 3D globe with data dots.
+
+Optimize Portfolio — bar graph rebalancing dynamically.
+
+🧠 Agent bubble transitions:
+
+“Your emotions are data.”
+“Your market behavior — decoded.”
+“Your next move — optimized.”
+
+✅ Use Lottie animations (from LottieFiles or Spline 3D scenes).
+
+🧩 SECTION 4 — AI AGENT SHOWCASE (Interactive)
+🤖 Layout:
+
+Split screen:
+
+Left: AI Chat interface demo (auto-typing text bubbles)
+
+Right: Agent face (animated gradient avatar glowing)
+
+💬 Example chat auto-loop:
+
+User: What’s the sentiment for L&T this week?
+Agent: 😄 Optimistic — backed by government infra spending.
+User: Should I invest ₹10,000?
+Agent: Diversify — 40% Equity, 30% Gold, 30% Bonds. 
+Expected ROI: +82% over 5 years 📈
+
+🎨 Motion:
+
+Chat text types out dynamically.
+
+Agent avatar subtly moves (floating animation).
+
+Soft sound wave effect in background.
+
+🧩 SECTION 5 — LIVE MARKET EMOTION (Dynamic Graph Section)
+📈 Visual:
+
+Full-screen background with a real-time (mock) sentiment heatmap:
+
+Tiles or bubbles representing sectors (Tech, Energy, Pharma, etc.)
+
+Color-coded by mood:
+
+Green → Optimistic
+
+Yellow → Neutral
+
+Red → Fear
+
+Above graph:
+
+“Live Market Sentiment: Cautious Optimism 😐”
+
+🧠 Agent speaks:
+
+“Tech shows recovery momentum, Energy remains volatil

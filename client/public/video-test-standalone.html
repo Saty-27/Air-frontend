@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div id="root" class="min-h-screen bg-gray-900 flex items-center justify-center p-8">
+        <div class="text-center">
+            <h1 class="text-4xl font-bold mb-8 text-white">Video Test Page</h1>
+            <div id="video-container"></div>
+        </div>
+    </div>
+
+    <script type="module">
+        import React from 'https://esm.sh/react@18.2.0';
+        import { createRoot } from 'https://esm.sh/react-dom@18.2.0/client';
+        
+        // Simple video component
+        function PremiumDashboardCard() {
+            return React.createElement('div', {
+                className: 'relative w-[800px] h-[500px] rounded-[22px] border border-white/20 bg-[#0B0F19]/80 backdrop-blur-[20px] p-6 overflow-hidden',
+                style: {
+                    transform: 'perspective(1200px) rotateX(5deg) rotateY(8deg)',
+                    boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.6), inset 0 0 20px rgba(108, 99, 255, 0.1)'
+                }
+            }, 
+                // Noise texture overlay
+                React.createElement('div', {
+                    className: 'absolute inset-0 opacity-5 pointer-events-none',
+                    style: {
+                        backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noiseFilter\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.65\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noiseFilter)\'/%3E%3C/svg%3E")'
+                    }
+                }),
+                
+                // Glow effect
+                React.createElement('div', {
+                    className: 'absolute inset-0 rounded-[22px] shadow-[0_0_30px_rgba(108,99,255,0.3)] pointer-events-none'
+                }),
+                
+                // Video Container
+                React.createElement('div', {
+                    className: 'absolute inset-0 w-full h-full rounded-[22px] overflow-hidden'
+                },
+                    // Fallback content
+                    React.createElement('div', {
+                        className: 'w-full h-full bg-gradient-to-br from-purple-900/30 to-indigo-900/30 flex items-center justify-center'
+                    },
+                        React.createElement('div', {
+                            className: 'text-center text-white'
+                        },
+                            React.createElement('div', {
+                                className: 'text-4xl mb-4'
+                            }, '🎬'),
+                            React.createElement('h3', {
+                                className: 'text-xl font-bold mb-2'
+                            }, 'A.I.R. Video Presentation'),
+                            React.createElement('p', {
+                                className: 'text-gray-300'
+                            }, 'Video placeholder')
+                        )
+                    )
+                )
+            );
+        }
+
+        const root = createRoot(document.getElementById('video-container'));
+        root.render(React.createElement(PremiumDashboardCard));
+    </script>
+</body>
+</html>
